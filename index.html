@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Webデザイナーとしてのポートフォリオサイト。論理的思考・デザイン力・コーディング能力を発信しています。" />
+  <title>PORTFOLIO — Web Design</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Cormorant Garamond (display) + Noto Sans JP (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===========================
+       HEADER (固定ナビゲーション)
+       Edit site title and nav links below
+  =========================== -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <!-- Replace Site Title Here -->
+      <a href="#home" class="site-logo">PORTFOLIO</a>
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="#home" class="nav-link">HOME</a></li>
+          <li><a href="#profile" class="nav-link">PROFILE</a></li>
+          <li><a href="#works" class="nav-link">WORKS</a></li>
+          <li><a href="#contact" class="nav-link">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===========================
+         HERO SECTION (メインビジュアル)
+         Replace your name, tagline, and description below
+    =========================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-shape"></div>
+      <div class="hero-content fade-in">
+        <p class="hero-label">Web Designer &amp; Developer</p>
+        <!-- Replace Your Name Here (in Japanese) -->
+        <h1 class="hero-name">チョン<span>チルン</span></h1>
+        <!-- Replace Tagline Here -->
+        <p class="hero-tagline">思考し、設計し、表現する。</p>
+        <!-- Replace Description Here -->
+        <p class="hero-desc">
+          論理的な構造設計と洗練されたビジュアルで、<br />
+          伝わるWebを創ります。
+        </p>
+        <a href="#works" class="btn-primary">作品を見る</a>
+      </div>
+      <div class="hero-line"></div>
+    </section>
+
+<!-- ===========================
+         CAREER PATH SECTION (経歴)
+         Replace each career milestone below
+    =========================== -->
+    <section class="section career-section" id="career">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">CAREER</span>
+          <h2 class="section-title">経歴</h2>
+        </div>
+
+        <div class="timeline fade-in">
+
+          <!-- Replace Career Item 1 Here -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2022.12</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">マレーシア高校 卒業</h3>
+              <p class="timeline-desc">小学校から高校までの教育を完全的に受けする</p>
+            </div>
+          </div>
+
+          <!-- Replace Career Item 2 Here -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2023.10</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">日本語学校</h3>
+              <p class="timeline-desc">ゼロから日本語を集中的に学習。</p>
+            </div>
+          </div>
+
+          <!-- Replace Career Item 3 Here -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2025.03</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">日本語学校 卒業</h3>
+              <p class="timeline-desc">1年半の日本語教育。</p>
+            </div>
+          </div>
+
+          <!-- Replace Career Item 4 Here -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2025.04</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">HAL東京 入学</h3>
+              <p class="timeline-desc">ITのWEBデザイン学ぶ</p>
+            </div>
+          </div>
+
+          <!-- Replace Career Item 5 Here -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">現在</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">就職活動開始</h3>
+              <p class="timeline-desc">これまでの学びと実績を集約し、Webデザイナーとしてのキャリアを本格始動。</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===========================
+         PROFILE SECTION (自己紹介)
+         Replace all personal information below
+    =========================== -->
+    <section class="section profile-section" id="profile">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">PROFILE</span>
+          <h2 class="section-title">自己紹介</h2>
+        </div>
+
+        <div class="profile-grid fade-in">
+
+          <!-- Replace Profile Image Here -->
+          <div class="profile-photo-wrap">
+            <div class="profile-photo-placeholder">
+              <img src="images/qiloong111.jpg"alt="photo">
+            </div>
+          </div>
+
+          <div class="profile-content">
+            <!-- Replace Self Introduction Paragraph Here -->
+            <p class="profile-intro">
+              はじめまして。Webデザインを学ぶチョンチルンと申します。<br /><br />
+              デザインとは「伝えるための設計」だと考えています。
+              見た目の美しさだけでなく、情報の構造・ユーザーの動線・コードの品質まで
+              一貫して意識することを大切にしています。<br /><br />
+              就職活動を通じて、自分のデザイン力とコーディング力を実務の場で発揮したいと考えております。
+            </p>
+
+            <!-- Replace Strengths Here -->
+            <div class="profile-block">
+              <h3 class="profile-block-title">強み</h3>
+              <ul class="strength-list">
+                <li>論理的な情報設計とUI設計の両立</li>
+                <li>ユーザー視点を意識した読みやすいレイアウト</li>
+                <li>セマンティックで保守性の高いコーディング</li>
+              </ul>
+            </div>
+
+            <!-- Replace Skills Here -->
+            <div class="profile-block">
+              <h3 class="profile-block-title">スキル</h3>
+              <div class="skills-list">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">レスポンシブデザイン</span>
+              </div>
+            </div>
+
+            <!-- Replace Value Proposition Here -->
+            <div class="profile-block">
+              <h3 class="profile-block-title">提供できる価値</h3>
+              <p class="profile-value">
+                デザインと実装の両方を担えるWeb制作者として、
+                企画段階からコーディングまで一貫してサポートします。
+                ビジネスの目的とユーザーニーズを結びつける、
+                目的に忠実なWebサイトを提案・制作いたします。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         WORKS SECTION (作品一覧)
+         Replace each work's image, title, description, and details below
+    =========================== -->
+    <section class="section works-section" id="works">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-label">WORKS</span>
+      <h2 class="section-title">制作実績</h2>
+    </div>
+
+    <div class="works-grid">
+
+     <!-- WORK 1 -->
+<a href="works/works1/3.17 tokyo/index.html" class="work-link">
+  <article class="work-card fade-in">
+    <div class="work-thumb">
+      <div class="work-thumb-inner">
+        <img src="images/works1.png" alt="東京ビジュアルプロジェクト">
+      </div>
+      <div class="work-overlay">
+        <span>詳細を見る</span>
+      </div>
+    </div>
+    <div class="work-info">
+      <h3 class="work-title">東京ビジュアルプロジェクト</h3>
+      <p class="work-catch">都市の空気を、デザインで切り取る。</p>
+    </div>
+  </article>
+</a>
+
+<!-- WORK 2 -->
+<a href="works/works2/横山裕一/index.html" class="work-link">
+  <article class="work-card fade-in">
+    <div class="work-thumb">
+      <div class="work-thumb-inner">
+        <img src="images/works2.png" alt="横山裕一 アーティストサイト">
+      </div>
+      <div class="work-overlay">
+        <span>詳細を見る</span>
+      </div>
+    </div>
+    <div class="work-info">
+      <h3 class="work-title">横山裕一 アーティストサイト</h3>
+      <p class="work-catch">個性を最大限に引き出すビジュアル設計。</p>
+    </div>
+  </article>
+</a>
+
+<!-- WORK 3 -->
+<a href="works/works3/自己紹介サイト/index.html" class="work-link">
+  <article class="work-card fade-in">
+    <div class="work-thumb">
+      <div class="work-thumb-inner">
+        <img src="images/works3.png" alt="自己紹介サイト">
+      </div>
+      <div class="work-overlay">
+        <span>詳細を見る</span>
+      </div>
+    </div>
+    <div class="work-info">
+      <h3 class="work-title">自己紹介サイト</h3>
+      <p class="work-catch">自分を、シンプルに、誠実に伝える。</p>
+    </div>
+  </article>
+</a>
+
+<!-- WORK 4 -->
+<a href="works/works4/マレーシア文化/index.html" class="work-link">
+  <article class="work-card fade-in">
+    <div class="work-thumb">
+      <div class="work-thumb-inner">
+        <img src="images/works4.png" alt="マレーシア文化紹介サイト">
+      </div>
+      <div class="work-overlay">
+        <span>詳細を見る</span>
+      </div>
+    </div>
+    <div class="work-info">
+      <h3 class="work-title">マレーシア文化紹介サイト</h3>
+      <p class="work-catch">多文化の魅力を、視覚的に伝える。</p>
+    </div>
+  </article>
+</a>
+
+<!-- WORK 5 -->
+<a href="works/works5/進撃の巨人/index.html" class="work-link">
+  <article class="work-card fade-in">
+    <div class="work-thumb">
+      <div class="work-thumb-inner">
+        <img src="images/works5.png" alt="進撃の巨人 テーマサイト">
+      </div>
+      <div class="work-overlay">
+        <span>詳細を見る</span>
+      </div>
+    </div>
+    <div class="work-info">
+      <h3 class="work-title">進撃の巨人 テーマサイト</h3>
+      <p class="work-catch">緊張感と世界観をデザインで再構築。</p>
+    </div>
+  </article>
+</a>
+
+<!-- WORK 6 -->
+<a href="works/works6/カフェサイト/index.html" class="work-link">
+  <article class="work-card fade-in">
+    <div class="work-thumb">
+      <div class="work-thumb-inner">
+        <img src="images/works6.png" alt="カフェ Web サイト">
+      </div>
+      <div class="work-overlay">
+        <span>詳細を見る</span>
+      </div>
+    </div>
+    <div class="work-info">
+      <h3 class="work-title">カフェ Web サイト</h3>
+      <p class="work-catch">温もりと洗練を両立した空間設計。</p>
+    </div>
+  </article>
+</a>
+    </div>
+  </div>
+</section>
+
+    <!-- ===========================
+         CONTACT SECTION (お問い合わせ)
+         Replace email and closing message below
+    =========================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">CONTACT</span>
+          <h2 class="section-title">お問い合わせ</h2>
+        </div>
+
+        <div class="contact-inner fade-in">
+          <!-- Replace Closing Message Here -->
+          <p class="contact-message">
+            制作のご依頼・ご質問・就職に関するお問い合わせは、<br />
+            下記メールアドレスよりお気軽にご連絡ください。
+          </p>
+          <!-- Replace Email Address Here -->
+          <a href="mailto:your.email@example.com" class="contact-email">
+            cqiloong@gmail.com
+          </a>
+          <p class="contact-response">通常2〜3日以内にご返信いたします。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===========================
+       FOOTER
+       Replace your name and year below
+  =========================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Replace Footer Name Here -->
+      <p class="footer-copy">&copy; 2026 チョン　チルン. All rights reserved.</p>
+      <a href="#top" class="back-to-top">PAGE TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
